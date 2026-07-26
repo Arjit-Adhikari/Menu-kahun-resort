@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Kahundanda Resort | Menu</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="css/menu2.css">
+
+</head>
+
+<body>
+
+<!--================ HEADER ================-->
+
+<header id="header">
+
+    <button id="menuBtn">
+
+        ☰
+
+    </button>
+
+   <div class="logo">
+    <img src="img/logo.png" alt="Kahundanda Resort">
+
+    <div class="logo-text">
+        <h2>Kahundanda Resort</h2>
+        <span>Pokhara, Nepal</span>
+    </div>
+</div>
+
+</header>
+
+
+<!--============== SIDEBAR ==============-->
+
+<div id="sidebar">
+
+    <div class="sidebar-top">
+
+        <img src="img/logo.png">
+
+        <span id="closeMenu">✕</span>
+
+    </div>
+
+    <ul id="categoryList">
+
+        <!-- JS -->
+
+    </ul>
+
+</div>
+
+<div id="overlay"></div>
+
+
+<!--============== HERO ==============-->
+
+<section class="hero">
+
+    <div class="slider">
+
+        <img class="slide active"
+             src="img/hero1.png">
+
+        <img class="slide"
+             src="img/hero2.jpeg">
+
+        <img class="slide"
+             src="img/hero3.png">
+
+    </div>
+
+    <div class="hero-content">
+
+        <h1>
+
+            Kahundanda Resort
+
+        </h1>
+
+        <p>
+
+            Escape Into Nature,
+            Taste The Tradition
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!--============== CONTACT ==============-->
+
+<section class="contact-buttons">
+
+    <a href="tel:+977 061587535"
+       class="call-card">
+
+        <div>
+
+            <h3>
+
+                Reception
+
+            </h3>
+
+            <span>
+
+                061587535
+
+            </span>
+
+        </div>
+
+        <i>
+
+            📞
+
+        </i>
+
+    </a>
+
+    <a href="tel:+9779825139229"
+       class="call-card">
+
+        <div>
+
+            <h3>
+
+                Kitchen
+
+            </h3>
+
+            <span>
+
+                9825139229
+
+            </span>
+
+        </div>
+
+        <i>
+
+            🍽️
+
+        </i>
+
+    </a>
+
+    <a href="tel:+9779825139229"
+       class="call-card">
+
+        <div>
+
+            <h3>
+
+                Manager
+
+            </h3>
+
+            <span>
+
+                9825139229
+
+            </span>
+
+        </div>
+
+        <i>
+
+            👨‍💼
+
+        </i>
+
+    </a>
+
+</section>
+
+
+<!--============== SEARCH ==============-->
+
+<section class="search-section">
+
+    <input
+
+        type="text"
+
+        id="search"
+
+        placeholder="Search your favourite food..."
+
+    >
+
+</section>
+
+
+<!--============== MENU ==============-->
+
+<main id="menuContainer">
+
+    <!-- Loaded from menu.json -->
+
+</main>
+
+
+<!--============== LOADER ==============-->
+
+<div id="loader">
+
+    <div class="spinner"></div>
+
+</div>
+
+
+<script src="js/drawer.js"></script>
+
+<script src="js/slider.js"></script>
+
+<script src="js/menu.js"></script>
+
+</body>
+
+</html>

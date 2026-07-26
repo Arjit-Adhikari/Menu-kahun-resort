@@ -1,0 +1,1214 @@
+/*==================================================
+    KAHUNDANDA RESORT
+    PREMIUM MENU CSS
+    PART 1
+==================================================*/
+
+/*==============================
+    GOOGLE FONTS
+==============================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/*==============================
+    RESET
+==============================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8f6f1;
+    color:#222;
+    overflow-x:hidden;
+    line-height:1.6;
+}
+
+/*==============================
+    VARIABLES
+==============================*/
+
+:root{
+
+    --primary:#234b36;
+    --primary-light:#2f6248;
+
+    --secondary:#c89b4a;
+
+    --background:#f8f6f1;
+
+    --white:#ffffff;
+
+    --text:#222222;
+
+    --gray:#707070;
+
+    --shadow:0 12px 35px rgba(0,0,0,.08);
+
+    --radius:18px;
+
+    --transition:.35s ease;
+
+}
+
+/*==============================
+    HEADER
+==============================*/
+
+#header{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    height:82px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:0 24px;
+
+    background:rgba(255,255,255,.90);
+
+    backdrop-filter:blur(18px);
+
+    border-bottom:1px solid rgba(0,0,0,.05);
+
+    z-index:999;
+
+    transition:.35s;
+
+}
+
+#header.scrolled{
+
+    background:rgba(255,255,255,.96);
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+/*==============================
+    MENU BUTTON
+==============================*/
+
+#menuBtn{
+
+    position:absolute;
+
+    left:20px;
+
+    width:48px;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#menuBtn:hover{
+
+    transform:scale(1.05);
+
+}
+
+/*==============================
+    LOGO
+==============================*/
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+}
+
+.logo img{
+
+    height:58px;
+
+    width:auto;
+
+    object-fit:contain;
+
+}
+
+.logo-text{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+}
+
+.logo-text h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:30px;
+
+    color:var(--primary);
+
+    line-height:1;
+
+}
+
+.logo-text span{
+
+    font-size:11px;
+
+    color:var(--gray);
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+
+    margin-top:3px;
+
+}
+
+/*==============================
+    HERO
+==============================*/
+
+.hero{
+
+    position:relative;
+
+    margin-top:82px;
+
+    width:100%;
+
+    height:100%;
+
+    overflow:hidden;
+
+}
+
+.slider{
+
+    position:relative;
+
+    width:100%;
+
+    height:100%;
+
+}
+
+.slide{
+
+    position:absolute;
+
+    inset:0;
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:fill;
+
+    opacity:0;
+
+    transition:opacity 1s ease;
+
+}
+
+.slide.active{
+
+    opacity:1;
+
+}
+
+.hero::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+
+        rgba(0,0,0,.25),
+
+        rgba(0,0,0,.55)
+
+    );
+
+}
+
+.hero-content{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    color:#fff;
+
+    z-index:5;
+
+    padding:20px;
+
+}
+
+.hero-content h1{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:56px;
+
+    font-weight:700;
+
+    margin-bottom:12px;
+
+}
+
+.hero-content p{
+
+    font-size:18px;
+
+    opacity:.95;
+
+    letter-spacing:1px;
+
+}
+
+/*==============================
+    CONTACT
+==============================*/
+
+.contact-buttons{
+
+    padding:30px 20px;
+
+    display:grid;
+
+    gap:18px;
+
+}
+
+.call-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    color:#222;
+
+    box-shadow:var(--shadow);
+
+    transition:.3s;
+
+}
+
+.call-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.call-card h3{
+
+    color:var(--primary);
+
+    margin-bottom:5px;
+
+    font-size:18px;
+
+}
+
+.call-card span{
+
+    color:var(--gray);
+
+    font-size:14px;
+
+}
+
+.call-card i{
+
+    width:56px;
+
+    height:56px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    font-size:24px;
+
+}
+
+/*==============================
+    SEARCH
+==============================*/
+
+.search-section{
+
+    position:sticky;
+
+    top:82px;
+
+    z-index:100;
+
+    background:var(--background);
+
+    padding:0 20px 20px;
+
+}
+
+#search{
+
+    width:100%;
+
+    height:58px;
+
+    border:none;
+
+    border-radius:40px;
+
+    padding:0 24px;
+
+    background:#fff;
+
+    box-shadow:var(--shadow);
+
+    outline:none;
+
+    font-size:15px;
+
+}
+
+#search:focus{
+
+    border:2px solid var(--primary);
+
+}
+
+/*==============================
+    MENU CONTAINER
+==============================*/
+
+#menuContainer{
+
+    padding:10px 20px 90px;
+
+}
+/*==================================================
+    PART 2
+    SIDEBAR + CATEGORY + MENU CARD
+==================================================*/
+
+/*==============================
+    SIDEBAR
+==============================*/
+
+#sidebar{
+
+    position:fixed;
+
+    top:0;
+
+    left:-320px;
+
+    width:300px;
+
+    height:100vh;
+
+    background:#fff;
+
+    z-index:1200;
+
+    transition:.4s ease;
+
+    overflow-y:auto;
+
+    box-shadow:0 0 40px rgba(0,0,0,.15);
+
+}
+
+#sidebar.active{
+
+    left:0;
+
+}
+
+.sidebar-top{
+
+    background:linear-gradient(
+
+        135deg,
+
+        var(--primary),
+
+        var(--primary-light)
+
+    );
+
+    padding:22px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.sidebar-top img{
+
+    width:130px;
+
+}
+
+#closeMenu{
+
+    color:#fff;
+
+    font-size:30px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#closeMenu:hover{
+
+    transform:rotate(90deg);
+
+}
+
+#categoryList{
+
+    list-style:none;
+
+    padding:20px;
+
+}
+
+#categoryList li{
+
+    padding:15px 18px;
+
+    border-radius:14px;
+
+    margin-bottom:10px;
+
+    cursor:pointer;
+
+    font-weight:500;
+
+    transition:.3s;
+
+    color:#444;
+
+}
+
+#categoryList li:hover{
+
+    background:#eef5f0;
+
+    color:var(--primary);
+
+    transform:translateX(8px);
+
+}
+
+#categoryList li.active{
+
+    background:var(--primary);
+
+    color:#fff;
+
+    box-shadow:0 8px 20px rgba(35,75,54,.25);
+
+}
+
+/*==============================
+    OVERLAY
+==============================*/
+
+#overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+    backdrop-filter:blur(2px);
+
+    display:none;
+
+    z-index:1100;
+
+}
+
+#overlay.active{
+
+    display:block;
+
+}
+
+/*==============================
+    CATEGORY
+==============================*/
+
+.category{
+
+    margin-bottom:55px;
+
+}
+
+.category-title{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:38px;
+
+    color:var(--primary);
+
+    margin-bottom:22px;
+
+    position:relative;
+
+    padding-bottom:10px;
+
+}
+
+.category-title::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:0;
+
+    width:90px;
+
+    height:3px;
+
+    border-radius:50px;
+
+    background:var(--secondary);
+
+}
+
+/*==============================
+    FOOD GRID
+==============================*/
+
+.food-grid{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+
+}
+
+/*==============================
+    FOOD CARD
+==============================*/
+
+.food-card{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:20px 22px;
+
+    box-shadow:var(--shadow);
+
+    transition:.3s;
+
+    border:1px solid rgba(0,0,0,.04);
+
+}
+
+.food-card:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 18px 35px rgba(0,0,0,.12);
+
+}
+
+.food-top{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    gap:18px;
+
+}
+
+.food-name{
+
+    flex:1;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    color:var(--text);
+
+}
+
+.food-price{
+
+    color:var(--primary);
+
+    font-weight:700;
+
+    font-size:20px;
+
+    white-space:nowrap;
+
+}
+
+/*==============================
+    DESCRIPTION
+==============================*/
+
+.food-description{
+
+    margin-top:10px;
+
+    color:var(--gray);
+
+    font-size:14px;
+
+    line-height:1.7;
+
+}
+
+/*==============================
+    NO RESULT / ERROR
+==============================*/
+
+.no-result,
+
+.error-box{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:50px 30px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow);
+
+}
+
+.no-result h2,
+
+.error-box h2{
+
+    color:var(--primary);
+
+    margin-bottom:10px;
+
+}
+
+.no-result p,
+
+.error-box p{
+
+    color:var(--gray);
+
+}
+
+/*==============================
+    LOADER
+==============================*/
+
+#loader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:#fff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:99999;
+
+}
+
+.spinner{
+
+    width:62px;
+
+    height:62px;
+
+    border-radius:50%;
+
+    border:6px solid #ececec;
+
+    border-top:6px solid var(--primary);
+
+    animation:spin .8s linear infinite;
+
+}
+
+@keyframes spin{
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+/*==================================================
+    PART 3
+    RESPONSIVE + ANIMATION + PREMIUM EFFECTS
+==================================================*/
+
+/*==============================
+    ANIMATION
+==============================*/
+
+.food-card,
+.category-title,
+.call-card{
+
+    animation:fadeUp .6s ease both;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==============================
+    CATEGORY SPACING
+==============================*/
+
+.category:last-child{
+
+    margin-bottom:0;
+
+}
+
+/*==============================
+    HOVER EFFECT
+==============================*/
+
+.food-card:hover .food-name{
+
+    color:var(--primary);
+
+}
+
+.food-card:hover .food-price{
+
+    transform:scale(1.05);
+
+}
+
+.food-price{
+
+    transition:.3s;
+
+}
+
+/*==============================
+    TABLET
+==============================*/
+
+@media(min-width:768px){
+
+    .hero{
+
+        height:450px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:72px;
+
+    }
+
+    .hero-content p{
+
+        font-size:22px;
+
+    }
+
+    .contact-buttons{
+
+        grid-template-columns:repeat(3,1fr);
+
+    }
+
+    .search-section{
+
+        padding:0 35px 25px;
+
+    }
+
+    #menuContainer{
+
+        padding:20px 35px 100px;
+
+        max-width:1000px;
+
+        margin:auto;
+
+    }
+
+    .food-card{
+
+        padding:24px 26px;
+
+    }
+
+    .food-name{
+
+        font-size:20px;
+
+    }
+
+    .food-price{
+
+        font-size:22px;
+
+    }
+
+}
+
+/*==============================
+    DESKTOP
+==============================*/
+
+@media(min-width:1200px){
+
+    .hero{
+
+        height:550px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:92px;
+
+    }
+
+    .hero-content p{
+
+        font-size:24px;
+
+    }
+
+    #menuContainer{
+
+        max-width:1180px;
+
+    }
+
+    .category-title{
+
+        font-size:42px;
+
+    }
+
+}
+
+/*==============================
+    MOBILE
+==============================*/
+
+@media(max-width:600px){
+
+    #header{
+
+        height:72px;
+
+        padding:0 14px;
+
+    }
+
+    .logo{
+
+        gap:10px;
+
+    }
+
+    .logo img{
+
+        height:44px;
+
+    }
+
+    .logo-text h2{
+
+        font-size:22px;
+
+    }
+
+    .logo-text span{
+
+        font-size:10px;
+
+    }
+
+    .hero{
+
+        margin-top:72px;
+
+        height:260px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:38px;
+
+    }
+
+    .hero-content p{
+
+        font-size:14px;
+
+    }
+
+    .category-title{
+
+        font-size:30px;
+
+    }
+
+    .food-top{
+
+        gap:10px;
+
+    }
+
+    .food-name{
+
+        font-size:16px;
+
+    }
+
+    .food-price{
+
+        font-size:18px;
+
+    }
+
+    .call-card{
+
+        padding:16px;
+
+    }
+
+}
+
+/*==============================
+    FOOTER
+==============================*/
+
+footer{
+
+    margin-top:80px;
+
+    background:linear-gradient(
+
+        135deg,
+
+        var(--primary),
+
+        var(--primary-light)
+
+    );
+
+    color:#fff;
+
+    text-align:center;
+
+    padding:60px 20px;
+
+}
+
+footer h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:38px;
+
+    margin-bottom:12px;
+
+}
+
+footer p{
+
+    opacity:.9;
+
+    margin-top:8px;
+
+}
+
+/*==============================
+    SCROLLBAR
+==============================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ececec;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--primary-light);
+
+}
+
+/*==============================
+    TEXT SELECTION
+==============================*/
+
+::selection{
+
+    background:var(--secondary);
+
+    color:#fff;
+
+}
+
+/*==============================
+    PREMIUM GLASS EFFECT
+==============================*/
+
+.food-card,
+.call-card{
+
+    backdrop-filter:blur(8px);
+
+}
+
+/*==============================
+    SMOOTH TRANSITIONS
+==============================*/
+
+*{
+
+    transition:
+
+        background-color .25s ease,
+
+        color .25s ease,
+
+        border-color .25s ease,
+
+        box-shadow .25s ease;
+
+}
